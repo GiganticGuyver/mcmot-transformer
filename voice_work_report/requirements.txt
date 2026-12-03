@@ -1,0 +1,9 @@
+anthropic>=2.16.0
+pydantic>=2.7
+faster-whisper>=1.1.0
+python-dotenv>=1.0
+# 마이크 녹음(--record) 사용 시
+sounddevice>=0.5
+soundfile>=0.12
+# 테스트
+pytest>=8
